@@ -54,7 +54,7 @@ const students = [
         isActive: true,
     }
 ]
-/* display all students using loop*/~
+/* display all students using loop*/
 for(let i = 0; i < students.length; i++){
     console.log(students[i].id + "|" + students[i].name + "|" + students[i].email + "|"
         + students[i].course + "|" + students[i].marks + "|"+ students[i].city + "|" 
